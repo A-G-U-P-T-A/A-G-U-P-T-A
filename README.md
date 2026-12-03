@@ -1,92 +1,61 @@
-# Arnab Gupta
+# Hi, I'm Arnab 👋
 
-### Senior Distributed Systems & Infrastructure Engineer
-**Bengaluru, India** · Open to **freelance / contract / consulting**
+**Senior engineer by day, product builder by night.** I build fast, private software in Rust, Java and Python. My products run in production on infrastructure I operate myself: AI agents, email, search, a browser engine, and privacy-first web tools.
 
-I build systems that don't fall over at 3am — high-throughput backends, Redis & messaging infrastructure, Kubernetes platforms, and AI tooling that ships.
+Bengaluru, India · Senior Software Engineer at [Gupshup](https://www.gupshup.io/) · Open to consulting
 
-**Available for short-term and long-term engagements.** Prefer remote; IST-friendly overlap.
-
-[📧 Email me](mailto:arnabgupta91996@gmail.com) · [Portfolio](https://cvfy.dev/u/arnabgupta) · [LinkedIn](https://www.linkedin.com/in/arnab-gupta-304a17137/) · [X](https://x.com/A_GUPTA_) · [GitHub](https://github.com/A-G-U-P-T-A)
+[Portfolio](https://cvfy.dev/u/arnabgupta) · [LinkedIn](https://www.linkedin.com/in/arnab-gupta-304a17137/) · [X](https://x.com/A_GUPTA_) · [Email](mailto:arnabgupta91996@gmail.com)
 
 ---
 
-### Hire me for
+### 🚀 What I'm building
 
-| Engagement | Outcomes |
-| --- | --- |
-| **Performance & scale** | Latency / throughput wins, load testing, profiling, concurrency fixes |
-| **Distributed systems** | Rate limiting, prioritization, caches, queues, Redis-backed services |
-| **Cloud-native infra** | Kubernetes migrations, Docker/runtime optimization, CI/CD hardening |
-| **Backend delivery** | APIs, microservices, Spring Boot / FastAPI services from design to prod |
-| **AI agent tooling** | MCP servers, LangGraph agents, LLM-assisted workflows |
-| **Integrations** | Slack bots, workspace automation, webhook / event pipelines |
+| Product | What it is | Link |
+| --- | --- | --- |
+| **Dola AI** | AI assistant for Unreal Engine: Blueprints and C++, a desktop app plus an editor plugin. Describe a game or a change in plain words and Dola builds it in the editor. | [dolaai.pro](https://dolaai.pro) |
+| **Pingmel** | A family of private products: Mail (a free `@pingmel.dev` address or your own domain), ad-free Search, a Browser with its own engine written in Rust, and a developer API. Drive and Photos are coming. | [pingmel.dev](https://pingmel.dev) · [Search](https://search.pingmel.dev) · [Browser](https://browser.pingmel.dev) |
+| **Local Tools** | Free tools that run in your browser: an API studio (a Postman alternative), an AEO / agent-readiness auditor, PDF and image studios, and Google Drive sync. | [localtools.fyi](https://localtools.fyi) |
+| **FreePDFWizard** | Merge, split, compress, convert, sign and OCR PDFs. Files never leave your device. | [freepdfwizard.com](https://freepdfwizard.com) |
+| **LaunchKudos** | A launch directory for startups, SaaS, AI tools and games: launch, collect upvotes, earn a backlink. | [launchkudos.com](https://launchkudos.com) |
 
-6+ years shipping production systems at [Gupshup](https://www.gupshup.io/), [Airtel Africa](https://www.airtel.africa/), [Tracxn](https://tracxn.com/), and [Quikr](https://www.quikr.com/). Comfortable owning a problem end-to-end or plugging into an existing team.
+### 🧰 Open source
 
----
+- **[Wireshark MCP](https://github.com/A-G-U-P-T-A/wireshark-mcp)**: packet analysis for AI agents through TShark / Wireshark
+- **[EmbeddedMQ](https://github.com/A-G-U-P-T-A/EmbeddedMQ)**: an embedded, low-latency message queue · [docs](https://a-g-u-p-t-a.github.io/EmbeddedMQ/)
+- **[qr-file-transfer](https://github.com/A-G-U-P-T-A/qr-file-transfer)**: offline file transfer by flashing QR frames · [demo](https://a-g-u-p-t-a.github.io/qr-file-transfer/)
+- **[Essentials C++](https://www.fab.com/listings/9e566211-5590-4288-9168-1676da100d24)**: a production Unreal Engine 5 plugin on Fab · [docs](https://essentialscpp.readthedocs.io/en/latest/index.html)
 
-### How I work
+### 🛠️ What I work with
 
-- Clear scope, weekly checkpoints, async-first communication
-- Production-minded: observability, tests, rollbacks, cost awareness
-- Can join as contractor for a spike, a migration, or an ongoing retainer
-- Stack fluency: **Java · Python · C · Rust** plus Redis, K8s, AWS, messaging
+**Rust · Java · Python · C · TypeScript** · Redis · Kubernetes · Docker · AWS · PostgreSQL · Unreal Engine · LLM agents & MCP
 
-→ **Start a conversation:** [arnabgupta91996@gmail.com](mailto:arnabgupta91996@gmail.com)
-
----
-
-### Experience
+<details>
+<summary><b>Experience</b> (7+ years in production backends)</summary>
 
 | Role | Company | When |
 | --- | --- | --- |
-| Senior Software Engineer - 2 | [Gupshup](https://www.gupshup.io/) | Oct 2025 – Present |
-| Senior Software Engineer - 1 | [Gupshup](https://www.gupshup.io/) | Nov 2023 – Sep 2025 |
+| Senior Software Engineer 2 | [Gupshup](https://www.gupshup.io/) | Oct 2025 – now |
+| Senior Software Engineer 1 | [Gupshup](https://www.gupshup.io/) | Nov 2023 – Sep 2025 |
 | Senior Software Engineer | [Airtel Africa](https://www.airtel.africa/) Digital Labs | Jul 2022 – Oct 2023 |
 | Software Engineer | [Airtel Africa](https://www.airtel.africa/) Digital Labs | Dec 2020 – Jun 2022 |
 | Software Engineer | [Tracxn Technologies](https://tracxn.com/) | May 2020 – Oct 2020 |
 | Associate Software Engineer | [Quikr India](https://www.quikr.com/) | Jul 2019 – May 2020 |
 
-### Stack
+B.Tech, Computer Science & Engineering, KIIT University (2019)
+</details>
 
-| | |
-| --- | --- |
-| **Languages** | Java, Python, C, Rust, SQL, Bash |
-| **Frameworks & Backend** | Spring Boot, FastAPI, REST APIs, Microservices |
-| **Distributed Systems & Infra** | Redis, RabbitMQ, Kubernetes, Docker, RocksDB, SeaweedFS |
-| **Cloud & DevOps** | AWS, GitLab CI/CD, Jenkins, Linux |
-| **Data** | MySQL, Google BigQuery, Elasticsearch, MongoDB |
-| **AI & Developer Tooling** | LLM Agents, MCP, LangGraph, OpenRouter, Cursor |
-| **Integrations** | Slack bots & workspace automation |
-| **Performance** | JMeter, load testing, profiling, concurrency, throughput optimization |
+<details>
+<summary><b>Hire me</b> for performance work, distributed systems, Kubernetes or AI agent tooling</summary>
 
-### Selected projects
+- **Performance & scale**: latency and throughput wins, load testing, profiling, concurrency fixes
+- **Distributed systems**: rate limiting, caches, queues, Redis-backed services
+- **Cloud-native infra**: Kubernetes migrations, Docker hardening, CI/CD
+- **AI agent tooling**: MCP servers, agent harnesses, LLM workflows
 
-- **[Dola AI](https://dolaai.pro/)** — Unreal Engine AI copilot (**WIP, closed source**) — agents for Blueprints, editor automation, and project knowledge
-- **[Wireshark MCP](https://github.com/A-G-U-P-T-A/wireshark-mcp)** — Packet analysis for AI agents via TShark / Wireshark
-- **[EmbeddedMQ](https://github.com/A-G-U-P-T-A/EmbeddedMQ)** — Embedded low-latency message queue · [docs](https://a-g-u-p-t-a.github.io/EmbeddedMQ/)
-- **[qr-file-transfer](https://github.com/A-G-U-P-T-A/qr-file-transfer)** — Offline file transfer by flashing QR frames · [demo](https://a-g-u-p-t-a.github.io/qr-file-transfer/)
-- **[Essentials C++](https://www.fab.com/listings/9e566211-5590-4288-9168-1676da100d24)** — Production Unreal Engine 5 plugin (Fab Marketplace) · [docs](https://essentialscpp.readthedocs.io/en/latest/index.html)
-- **[Draw Any](https://draw-any.up.railway.app)** — Natural language → structured flowcharts
-
-### Education
-
-B.Tech, Computer Science & Engineering — KIIT University, Bhubaneswar (2019)
+Remote, IST-friendly. Write to [arnabgupta91996@gmail.com](mailto:arnabgupta91996@gmail.com).
+</details>
 
 ---
 
-### Activity
-
-| Currently Working On - Last 28 days | wireshark-mcp Activity Trends |
-| --- | --- |
-| <a href="https://next.ossinsight.io/widgets/official/compose-currently-working-on?activity_type=all&user_id=21005910" target="_blank"><picture><source media="(prefers-color-scheme: dark)" srcset="https://next.ossinsight.io/widgets/official/compose-currently-working-on/thumbnail.png?activity_type=all&user_id=21005910&image_size=auto&color_scheme=dark"><img alt="Currently working on" src="https://next.ossinsight.io/widgets/official/compose-currently-working-on/thumbnail.png?activity_type=all&user_id=21005910&image_size=auto&color_scheme=light"></picture></a> | <a href="https://next.ossinsight.io/widgets/official/compose-activity-trends?repo_id=958029965" target="_blank"><picture><source media="(prefers-color-scheme: dark)" srcset="https://next.ossinsight.io/widgets/official/compose-activity-trends/thumbnail.png?repo_id=958029965&image_size=auto&color_scheme=dark"><img alt="wireshark-mcp activity trends" src="https://next.ossinsight.io/widgets/official/compose-activity-trends/thumbnail.png?repo_id=958029965&image_size=auto&color_scheme=light"></picture></a> |
-
-| wireshark-mcp Star History | qr-file-transfer Activity Trends |
-| --- | --- |
-| <a href="https://next.ossinsight.io/widgets/official/analyze-repo-stars-history?repo_id=958029965" target="_blank"><picture><source media="(prefers-color-scheme: dark)" srcset="https://next.ossinsight.io/widgets/official/analyze-repo-stars-history/thumbnail.png?repo_id=958029965&image_size=auto&color_scheme=dark"><img alt="wireshark-mcp star history" src="https://next.ossinsight.io/widgets/official/analyze-repo-stars-history/thumbnail.png?repo_id=958029965&image_size=auto&color_scheme=light"></picture></a> | <a href="https://next.ossinsight.io/widgets/official/compose-activity-trends?repo_id=1327647895" target="_blank"><picture><source media="(prefers-color-scheme: dark)" srcset="https://next.ossinsight.io/widgets/official/compose-activity-trends/thumbnail.png?repo_id=1327647895&image_size=auto&color_scheme=dark"><img alt="qr-file-transfer activity trends" src="https://next.ossinsight.io/widgets/official/compose-activity-trends/thumbnail.png?repo_id=1327647895&image_size=auto&color_scheme=light"></picture></a> |
-
 ![GitHub stats](./profile/stats.svg)
 ![Top languages](./profile/top-langs.svg)
-
-<!-- Made with [OSS Insight](https://ossinsight.io/) -->

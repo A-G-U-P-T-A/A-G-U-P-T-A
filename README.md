@@ -21,8 +21,10 @@ Bengaluru, India · Senior Software Engineer at [Gupshup](https://www.gupshup.io
 ### 🧰 Open source
 
 - **[Wireshark MCP](https://github.com/A-G-U-P-T-A/wireshark-mcp)**: packet analysis for AI agents through TShark / Wireshark
+- **[Kismet Wireless MCP](https://github.com/A-G-U-P-T-A/kismet-wireless-mcp)**: wireless network status, devices and alerts from Kismet for AI agents
 - **[EmbeddedMQ](https://github.com/A-G-U-P-T-A/EmbeddedMQ)**: an embedded, low-latency message queue · [docs](https://a-g-u-p-t-a.github.io/EmbeddedMQ/)
 - **[qr-file-transfer](https://github.com/A-G-U-P-T-A/qr-file-transfer)**: offline file transfer by flashing QR frames · [demo](https://a-g-u-p-t-a.github.io/qr-file-transfer/)
+- **[Vulkan ImGui Docking Setup](https://github.com/A-G-U-P-T-A/VulkanImguiDockingSetup)**: a Vulkan + Dear ImGui docking starter for C++ engine and tool work
 - **[Essentials C++](https://www.fab.com/listings/9e566211-5590-4288-9168-1676da100d24)**: a production Unreal Engine 5 plugin on Fab · [docs](https://essentialscpp.readthedocs.io/en/latest/index.html)
 
 ### 🛠️ What I work with

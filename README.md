@@ -1,6 +1,6 @@
 # Hi, I'm Arnab 👋
 
-**Senior engineer by day, product builder by night.** I build fast, private software in Rust, Java and Python. My products run in production on infrastructure I operate myself: AI agents, email, search, a browser engine, and privacy-first web tools.
+**Senior engineer by day, product builder by night.** I build fast, private software in Rust, Java and Python. My products run in production on infrastructure I operate myself: AI agents, email, a browser engine, and privacy-first web tools.
 
 Bengaluru, India · Senior Software Engineer at [Gupshup](https://www.gupshup.io/) · Open to consulting
 
@@ -13,7 +13,7 @@ Bengaluru, India · Senior Software Engineer at [Gupshup](https://www.gupshup.io
 | Product | What it is | Link |
 | --- | --- | --- |
 | **Dola AI** | AI assistant for Unreal Engine: Blueprints and C++, a desktop app plus an editor plugin. Describe a game or a change in plain words and Dola builds it in the editor. | [dolaai.pro](https://dolaai.pro) |
-| **Pingmel** | A family of private products: Mail (a free `@pingmel.dev` address or your own domain), ad-free Search, a Browser with its own engine written in Rust, and a developer API. Drive and Photos are coming. | [pingmel.dev](https://pingmel.dev) · [Search](https://search.pingmel.dev) · [Browser](https://browser.pingmel.dev) |
+| **Pingmel** | Private email: a free `@pingmel.dev` address or your own domain, with a developer API for email. Plus Pingmel Browser, a web browser with its own engine written in Rust. | [pingmel.dev](https://pingmel.dev) · [Browser](https://browser.pingmel.dev) |
 | **Local Tools** | Free tools that run in your browser: an API studio (a Postman alternative), an AEO / agent-readiness auditor, PDF and image studios, and Google Drive sync. | [localtools.fyi](https://localtools.fyi) |
 | **FreePDFWizard** | Merge, split, compress, convert, sign and OCR PDFs. Files never leave your device. | [freepdfwizard.com](https://freepdfwizard.com) |
 | **LaunchKudos** | A launch directory for startups, SaaS, AI tools and games: launch, collect upvotes, earn a backlink. | [launchkudos.com](https://launchkudos.com) |

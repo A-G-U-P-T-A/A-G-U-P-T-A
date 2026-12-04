@@ -13,7 +13,7 @@ Bengaluru, India · Senior Software Engineer at [Gupshup](https://www.gupshup.io
 | Product | What it is | Link |
 | --- | --- | --- |
 | **Dola AI** | AI assistant for Unreal Engine: Blueprints and C++, a desktop app plus an editor plugin. Describe a game or a change in plain words and Dola builds it in the editor. | [dolaai.pro](https://dolaai.pro) |
-| **Pingmel** | Private email: a free `@pingmel.dev` address or your own domain, with a developer API for email. Plus Pingmel Browser, a web browser with its own engine written in Rust. | [pingmel.dev](https://pingmel.dev) · [Browser](https://browser.pingmel.dev) |
+| **Pingmel** | Private email: a free `@pingmel.dev` address or your own domain, with a developer API for email. Plus Pingmel Browser, a fast private browser with a native Rust interface and built-in tracker blocking. | [pingmel.dev](https://pingmel.dev) · [Browser](https://browser.pingmel.dev) |
 | **Local Tools** | Free tools that run in your browser: an API studio (a Postman alternative), an AEO / agent-readiness auditor, PDF and image studios, and Google Drive sync. | [localtools.fyi](https://localtools.fyi) |
 | **FreePDFWizard** | Merge, split, compress, convert, sign and OCR PDFs. Files never leave your device. | [freepdfwizard.com](https://freepdfwizard.com) |
 | **LaunchKudos** | A launch directory for startups, SaaS, AI tools and games: launch, collect upvotes, earn a backlink. | [launchkudos.com](https://launchkudos.com) |
